@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花官网首页_探花品牌官方门户_探花生活方式与城市精选</title>
+<meta name="description" content="探花官网首页是探花品牌官方门户，汇聚探花榜、城市精选、生活方式内容与会员服务，呈现值得被记录的人与事，随时了解探花最新动态。">
+<meta name="keywords" content="探花官网首页,探花品牌,探花榜,城市精选,探花生活方式">
+<meta name="author" content="探花品牌">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f5d8a;
+  --accent:#d98a3c;
+  --accent-soft:#f6e4cf;
+  --ink:#1b2230;
+  --ink-2:#4a5568;
+  --line:#dde3ec;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --ok:#2f8a63;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,58,95,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,1.1rem + 2.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,1rem + 1.1vw,1.85rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.22rem);color:var(--ink)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.section{padding:clamp(2.2rem,1rem + 4vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.5rem;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;font-weight:600;cursor:pointer;font-size:.95rem;transition:.2s;background:var(--brand);color:#fff}
+.btn:hover,.btn:focus-visible{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+.btn.small{padding:.4rem .8rem;font-size:.85rem}
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand);letter-spacing:.12em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav-links{display:flex;align-items:center;gap:1.15rem;list-style:none;margin:0;padding:0}
+.nav-links a{font-size:.95rem;color:var(--ink-2);font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.55rem}
+.search-box{display:flex;align-items:center;background:#eef2f8;border-radius:999px;padding:.28rem .3rem .28rem .8rem;border:1px solid transparent;transition:.2s}
+.search-box:focus-within{border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 3px rgba(47,93,138,.12)}
+.search-box input{border:0;background:transparent;outline:none;font-size:.9rem;width:150px;color:var(--ink);font-family:inherit}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.85rem}
+.search-box button:hover{background:var(--accent)}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;width:42px;height:40px;cursor:pointer;position:relative}
+.menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{position:absolute;left:50%;transform:translateX(-50%);width:20px;height:2px;background:var(--brand);content:"";transition:.25s}
+.menu-toggle span{top:50%;margin-top:-1px}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+.menu-toggle[aria-expanded="true"] span{background:transparent}
+.menu-toggle[aria-expanded="true"] span::before{top:0;transform:translateX(-50%) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span::after{top:0;transform:translateX(-50%) rotate(-45deg)}
+@media (max-width:960px){
+  .menu-toggle{display:block}
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .2rem;border-bottom:1px solid var(--line)}
+  .search-box input{width:110px}
+}
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(135deg,#1f3a5f 0%,#2f5d8a 55%,#3f7ba8 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 320px at 85% 15%,rgba(217,138,60,.35),transparent 70%);pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,1.5rem + 5vw,5rem) 0}
+.hero h1{color:#fff}
+.hero p{color:rgba(255,255,255,.86);font-size:1.02rem;max-width:56ch}
+.hero .badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.3rem .85rem;font-size:.82rem;margin-bottom:1rem}
+.hero .badge i{width:7px;height:7px;border-radius:50%;background:#ffd9a8;display:inline-block}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div strong{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:rgba(255,255,255,.75)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn.ghost:hover{background:#fff;color:var(--brand)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+}
+/* cards / grid */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:960px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(31,58,95,.14);border-color:#c9d6e8}
+.card h3{margin-bottom:.45rem}
+.card p{margin-bottom:.6rem;font-size:.95rem}
+.card .meta{font-size:.8rem;color:#8892a4;letter-spacing:.04em}
+.tag{display:inline-block;font-size:.75rem;background:var(--accent-soft);color:#8a5318;border-radius:999px;padding:.12rem .6rem;margin:0 .3rem .3rem 0;font-weight:600}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.38rem .9rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.18s;font-family:inherit}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center}
+/* highlight list */
+.article-row{display:grid;grid-template-columns:220px 1fr;gap:1.3rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin-bottom:1.2rem;transition:.2s}
+.article-row:hover{box-shadow:0 14px 30px rgba(31,58,95,.13)}
+.article-row img{height:100%;min-height:170px;object-fit:cover}
+.article-row .body{padding:1.1rem 1.2rem 1.1rem 0}
+@media (max-width:680px){
+  .article-row{grid-template-columns:1fr}
+  .article-row .body{padding:0 1.1rem 1.2rem}
+  .article-row img{max-height:200px}
+}
+/* persona */
+.persona{display:flex;gap:1rem;align-items:flex-start}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 64px;border:2px solid #fff;box-shadow:0 4px 12px rgba(31,58,95,.18)}
+.persona-info h3{margin-bottom:.15rem}
+.persona-info .role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.35rem}
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.3rem;font-weight:700;transition:.2s}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{background:#f2f6fb}
+.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+/* cta band */
+.band{background:linear-gradient(120deg,#223f63,#2f5d8a 60%,#3a6f9f);color:#fff;border-radius:22px;padding:clamp(1.6rem,1rem + 3vw,3rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;box-shadow:0 20px 40px rgba(31,58,95,.25)}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.84);margin-bottom:0}
+.band .btn{background:var(--accent);color:#231402}
+.band .btn:hover{background:#e89a4d;color:#231402}
+@media (max-width:760px){.band{grid-template-columns:1fr}}
+/* footer */
+footer.site{background:#16253b;color:#c7d3e3;margin-top:2rem;padding:2.6rem 0 1.4rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.45rem;font-size:.9rem}
+.foot-grid a{color:#c7d3e3}
+.foot-grid a:hover{color:#f0b36b}
+.foot-logo{font-size:1.25rem;font-weight:800;color:#fff;letter-spacing:.1em;margin-bottom:.6rem}
+.foot-desc{font-size:.88rem;color:#9fb0c8;max-width:34ch}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8ea2bd}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+/* toast + modal */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#16253b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(16,28,44,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:300}
+.modal.show{display:flex}
+.modal-card{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative;animation:pop .22s ease}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-card h3{margin-bottom:.5rem;color:var(--brand)}
+.modal-card p{font-size:.94rem}
+.modal-close{position:absolute;right:.8rem;top:.6rem;border:0;background:transparent;font-size:1.4rem;color:#8892a4;cursor:pointer;line-height:1}
+.modal-close:hover{color:var(--brand)}
+/* actions */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.act{background:#f0f4fa;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.18s;display:inline-flex;align-items:center;gap:.3rem}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.on.fav{background:var(--accent);border-color:var(--accent);color:#231402}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#toTop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(31,58,95,.3);opacity:0;pointer-events:none;transition:.25s;z-index:120}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="探花官网首页"><span class="dot" aria-hidden="true"></span>探花</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#ranking">探花榜</a></li>
+        <li><a href="#city">城市精选</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#service">会员服务</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+
+      <div class="nav-tools">
+        <div class="search-box">
+          <label for="siteSearch" class="visually-hidden">站内搜索</label>
+          <input id="siteSearch" type="search" placeholder="搜索城市、人物、主题" autocomplete="off">
+          <button type="button" id="searchBtn" aria-label="搜索">⌕</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单"><span></span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="badge"><i aria-hidden="true"></i>探花官网首页 · 二〇二六年度精选季</span>
+          <h1 id="heroTitle">探花官网首页：记录值得被看见的人与城</h1>
+          <p>探花相信，美好不在于喧嚣，而在于被认真对待。从城市街巷到日常匠心，从人物故事到生活方式提案，探花官网首页为你聚合每一份值得停留的细节，让发现本身成为一种审美。</p>
+          <div class="hero-cta">
+            <a class="btn" href="#ranking">浏览探花榜</a>
+            <a class="btn ghost" href="#city">进入城市精选</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>26</strong><span>覆盖城市</span></div>
+            <div><strong>180+</strong><span>入选人物</span></div>
+            <div><strong>72</strong><span>线下共赏活动</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="探花官网首页呈现的城市山野晨光与远方景色" width="900" height="675" loading="eager">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Statement</span>
+        <h2 id="aboutTitle">探花的品牌主张：以温和的目光重新发现</h2>
+        <p>探花不是一场评比，而是一种观察方式。我们走进街角小店、手作工坊、社区书房与城市边缘的绿道，把那些被匆忙忽略的光亮收集起来，整理成可被阅读、可被参与的日常叙事。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">发现</span>
+          <h3>不追逐热度，只寻找厚度</h3>
+          <p>探花官网首页的每一个条目都来自实地走访与长期观察。我们更关心一个人坚持了多久、一家店服务了多少街坊，而不是一时的流量数字。这种克制的标准，让探花榜保持着难得的安静气质。</p>
+        </article>
+        <article class="card">
+          <span class="tag">呈现</span>
+          <h3>让细节自己说话</h3>
+          <p>光影、木纹、一杯手冲的温度，构成探花式表达的基本语汇。我们以图文并重的方式记录现场，避免过度修饰，让读者在翻页之间就能感受到空气的湿度与人的神情。</p>
+        </article>
+        <article class="card">
+          <span class="tag">连接</span>
+          <h3>把同好聚在一处</h3>
+          <p>探花全年在多个城市举办小型共赏会，围绕器物、影像、饮食与读写展开交流。探花官网首页会同步更新活动纪要，让未能到场的人也能读到现场的余温。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking -->
+  <section class="section" id="ranking" aria-labelledby="rankTitle" style="background:#eef3f9">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selection</span>
+        <h2 id="rankTitle">探花榜 · 本季入选名录</h2>
+        <p>按主题筛选本季探花榜入选内容，涵盖人物、空间与生活方式三类。点击标签即可切换，页面上方的搜索框同样支持实时过滤，输入「器物」「食集」或城市名试试看。</p>
+      </div>
+      <div class="filters" id="rankFilters" role="group" aria-label="探花榜主题筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="人物">人物</button>
+        <button class="chip" type="button" data-filter="空间">空间</button>
+        <button class="chip" type="button" data-filter="生活">生活方式</button>
+      </div>
+
+      <div class="grid g3" id="rankGrid">
+        <article class="card rank-card" data-cat="人物" data-key="器物 苏州 修复">
+          <span class="tag">人物</span>
+          <h3>程知微 · 在苏州修复旧器物的人</h3>
+          <p>他用十四年时间琢磨一道漆的裂纹，把别人眼里的残缺变成器物新的年轮。探花在平江路的一间小院里拜访了他，听他谈耐心、谈时间，也谈为什么不愿加速。</p>
+          <div class="meta">苏州 · 器物修复 · 本季入选</div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <b class="num">328</b></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button" data-url="#ranking">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card rank-card" data-cat="空间" data-key="书店 社区 南京 阅读">
+          <span class="tag">空间</span>
+          <h3>南窗书屋 · 社区二楼的一盏长明灯</h3>
+          <p>不卖畅销榜，不做打卡墙，一间只有四十二平方米的社区书店，靠借阅与夜读会维持了七年。探花记录了它的读者留言本，也记下了店主的一句话：慢一点，人才会留下。</p>
+          <div class="meta">南京 · 社区阅读 · 本季入选</div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <b class="num">276</b></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button" data-url="#ranking">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card rank-card" data-cat="生活" data-key="食集 早市 成都 早餐">
+          <span class="tag">生活方式</span>
+          <h3>清晨五点 · 成都早市的第三种时间</h3>
+          <p>当城市还在睡，青菜已经带着露水上了摊。我们用一周时间跟拍一个早市，看摊主、面馆与晨跑的人如何共享一段不属于打卡的时光。</p>
+          <div class="meta">成都 · 饮食日常 · 本季入选</div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <b class="num">412</b></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button" data-url="#ranking">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card rank-card" data-cat="人物" data-key="声音 录音 厦门 匠人">
+          <span class="tag">人物</span>
+          <h3>林听 · 收集城市声音的录音师</h3>
+          <p>她的硬盘里存着三百多个城市清晨：轮渡的汽笛、菜场的叫卖、清扫街面的扫帚声。探花与她一同坐在海边，谈声音如何成为一座城市的年轮。</p>
+          <div class="meta">厦门 · 声音采集 · 本季入选</div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <b class="num">198</b></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button" data-url="#ranking">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card rank-card" data-cat="空间" data-key="茶室 老宅 杭州 器">
+          <span class="tag">空间</span>
+          <h3>半闲茶室 · 藏在老宅后的四方天井</h3>
+          <p>推开木门，天井里只放得下两张茶桌。主人坚持每天只接待十位客人，她说，空间小一点，人才会认真一点。探花在这里待了整整一个下午。</p>
+          <div class="meta">杭州 · 茶与器物 · 本季入选</div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <b class="num">356</b></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button" data-url="#ranking">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card rank-card" data-cat="生活" data-key="徒步 山野 广州 周末">
+          <span class="tag">生活方式</span>
+          <h3>周末山野 · 广州近郊的四条轻徒步线</h3>
+          <p>不需要长途跋涉，也不必装备齐全。探花编辑部整理出四条两小时内可达的轻徒步路线，附上沿途的水点、树荫与凉茶铺，让周末多一种打开方式。</p>
+          <div class="meta">广州 · 户外日常 · 本季入选</div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <b class="num">503</b></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button" data-url="#ranking">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="rankEmpty">暂时没有匹配的入选内容，换个关键词试试，例如「苏州」「茶室」或「器物」。</p>
+    </div>
+  </section>
+
+  <!-- City -->
+  <section class="section" id="city" aria-labelledby="cityTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">City Journal</span>
+        <h2 id="cityTitle">城市精选 · 以脚步丈量街区</h2>
+        <p>探花官网首页的城市精选不是攻略清单，而是一份份带着体温的街区笔记。我们从一条街开始，认识一座城的人情、节奏与味道。</p>
+      </div>
+
+      <article class="article-row">
+        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=700&q=70" alt="探花城市精选中的苏州水巷与旧屋街景" loading="lazy" width="700" height="520">
+        <div class="body">
+          <span class="tag">苏州</span>
+          <h3>平江路以西：三条很少被写进笔记的小巷</h3>
+          <p>离开主街往西走，游客的声音渐渐退去，剩下晾衣绳、矮墙和午后打盹的猫。探花在巷子里遇到一位修伞的老人，他说这条巷子最好的时间，是雨停后的半小时。我们把这些具体的时刻整理成一份可复访的路线，包括一家只在上午营业的糖粥铺。</p>
+          <div class="meta">街区笔记 · 步行约 2.4 公里 · 建议半天</div>
+        </div>
+      </article>
+
+      <article class="article-row">
+        <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=700&q=70" alt="探花城市精选提到的成都街巷与市井生活" loading="lazy" width="700" height="520">
+        <div class="body">
+          <span class="tag">成都</span>
+          <h3>玉林之外：傍晚六点的社区小广场</h3>
+          <p>广场不大，却同时容纳了下棋的老人、跳绳的孩子和刚刚下班的年轻人。探花在这里坐了两个傍晚，记录下一家没有招牌的冒菜摊如何成为邻里交换消息的据点。城市精选希望呈现的，正是这种不被打扰的日常秩序。</p>
+          <div class="meta">街区笔记 · 傍晚时段 · 适合慢走</div>
+        </div>
+      </article>
+
+      <article class="article-row">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=700&q=70" alt="探花城市精选中的杭州老宅与茶室庭院" loading="lazy" width="700" height="520">
+        <div class="body">
+          <span class="tag">杭州</span>
+          <h3>从老宅天井到山脚茶室：一段安静的下午</h3>
+          <p>这条路线只有四个停留点：一间木作铺、一处天井、一家山脚茶室和一段竹林小径。探花建议把手机调成静音，留出两小时不被打断的时间。城市精选的编辑说，好的路线应该让人忘记路线本身。</p>
+          <div class="meta">街区笔记 · 步行约 3 公里 · 建议两小时</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="section" id="stories" aria-labelledby="storiesTitle" style="background:#eef3f9">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">People</span>
+        <h2 id="storiesTitle">人物故事 · 把日子过成作品</h2>
+        <p>探花官网首页持续记录那些在自己的领域里安静深耕的人。他们未必有名，但都有一套与时间相处的方法。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card persona">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="探花人物故事嘉宾、花艺工作室主理人何澄" loading="lazy" width="200" height="200">
+          <div class="persona-info">
+            <h3>何澄 · 花艺工作室主理人</h3>
+            <div class="role">杭州 · 植物与季节</div>
+            <p>她只做当季的花，不用进口枝材。何澄说，花艺最难的并不是造型，而是承认每一种植物都有自己的脾气。探花在她的工作室待了一个秋天，看她把落枝、枯叶与野花重新摆成一束不完美的作品。</p>
+          </div>
+        </article>
+        <article class="card persona">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="探花人物故事嘉宾、木作匠人陆行舟" loading="lazy" width="200" height="200">
+          <div class="persona-info">
+            <h3>陆行舟 · 木作匠人</h3>
+            <div class="role">苏州 · 手作与器物</div>
+            <p>他的工作台上没有电动工具，所有榫卯靠一把凿子完成。陆行舟不接急单，一件小凳要做上二十天。他说，慢不是态度，是这把木头要求的节奏。探花记录了他为一个社区书房修补旧椅的全过程。</p>
+          </div>
+        </article>
+        <article class="card persona">
+          <img class="avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=70" alt="探花人物故事嘉宾、社区书店店主沈言" loading="lazy" width="200" height="200">
+          <div class="persona-info">
+            <h3>沈言 · 社区书店店主</h3>
+            <div class="role">南京 · 阅读与邻里</div>
+            <p>她把书店开在居民楼二楼，只因为这里离生活最近。七年里，书架换过三次位置，读者留言本却一直放在门口。沈言说，书店的价值不是卖了多少书，而是有多少人愿意在这里多坐十分钟。</p>
+          </div>
+        </article>
+        <article class="card persona">
+          <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="探花人物故事嘉宾、早餐摊主陈伯" loading="lazy" width="200" height="200">
+          <div class="persona-info">
+            <h3>陈伯 · 早餐摊主</h3>
+            <div class="role">成都 · 饮食与街坊</div>
+            <p>凌晨三点起面，五点半出摊，陈伯在这条街上做了二十三年早餐。他记得每个老顾客的口味，也记得谁家孩子考上了大学。探花拍下他收摊后擦桌子的样子，那是一种被时间打磨过的从容。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section class="section" id="service" aria-labelledby="serviceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Membership</span>
+        <h2 id="serviceTitle">会员服务 · 与探花一起走出去</h2>
+        <p>探花官网首页提供三种参与方式，覆盖阅读、活动与深度探访。无论你身处哪座城市，都能找到适合自己的入口。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>阅者 · 免费</h3>
+          <p>每周收到探花简报，阅读城市笔记与人物故事全文，参与线上话题讨论。适合希望安静阅读、慢慢积累的你。</p>
+          <ul style="padding-left:1.1rem;color:var(--ink-2);font-size:.93rem">
+            <li>全年 48 期精选简报</li>
+            <li>探花榜历史名录查阅</li>
+            <li>线上共读社群准入</li>
+          </ul>
+        </article>
+        <article class="card" style="border-color:var(--brand-2);box-shadow:0 16px 34px rgba(31,58,95,.16)">
+          <span class="tag" style="background:var(--brand);color:#fff">推荐</span>
+          <h3>行者 · 年度</h3>
+          <p>在阅读权益之上，加入线下共赏会与城市探访，与编辑、主理人面对面交流，获得第一手的城市路线与器物心得。</p>
+          <ul style="padding-left:1.1rem;color:var(--ink-2);font-size:.93rem">
+            <li>全年 6 场线下共赏会</li>
+            <li>城市探访优先报名</li>
+            <li>年度精选实物手册</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>同行 · 合作</h3>
+          <p>面向独立主理人、社区空间与文化机构。探花提供内容共建、联合活动与长期记录，帮助好内容被更多人看见。</p>
+          <ul style="padding-left:1.1rem;color:var(--ink-2);font-size:.93rem">
+            <li>联合策划与内容共创</li>
+            <li>探花榜专题推荐</li>
+            <li>年度品牌活动联动</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:2.2rem">
+        <div>
+          <h2>订阅探花简报，每周一封安静的来信</h2>
+          <p>把城市里值得停一停的细节，送到你的收件箱。我们不做推送轰炸，只在真正有内容时写信给你。</p>
+        </div>
+        <div style="justify-self:end">
+          <button class="btn" type="button" id="subscribeBtn">立即订阅</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#eef3f9">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于探花官网首页的常见问题</h2>
+        <p>以下是读者最常提到的几个问题，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>探花榜的入选标准是什么？</summary>
+          <div class="faq-body">探花榜不设公众投票，也不以商业合作作为入选条件。编辑团队依据长期观察、实地走访与多方访谈进行评估，重点关注持续性、社区价值与真实质感。每季入选名录会在探花官网首页同步更新。</div>
+        </details>
+        <details>
+          <summary>探花官网首页的内容会定期更新吗？</summary>
+          <div class="faq-body">会。城市精选与人物故事按周更新，探花榜按季度发布。我们更看重内容的完整度而非更新频率，因此不会为了数量而牺牲阅读体验。</div>
+        </details>
+        <details>
+          <summary>如何参加探花的线下共赏会？</summary>
+          <div class="faq-body">行者会员可优先报名，活动信息会在探花官网首页与简报中同步发布。每场活动人数控制在三十人以内，确保交流充分。报名后如需取消，请提前三天告知，以便将名额让给其他同好。</div>
+        </details>
+        <details>
+          <summary>可以推荐自己熟悉的城市或主理人吗？</summary>
+          <div class="faq-body">非常欢迎。探花官网首页底部设有投稿与推荐入口，也可以通过订阅邮件直接回信。我们会认真阅读每一封来信，并在合适的时候安排走访。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">探花</div>
+        <p class="foot-desc">探花官网首页，记录值得被看见的人与城。以温和的目光重新发现日常，让每一次停留都有意义。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#ranking">探花榜</a></li>
+          <li><a href="#city">城市精选</a></li>
+          <li><a href="#stories">人物故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#service">会员服务</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#ranking" id="footCopy">复制分享链接</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>合作邮箱：hello@example.com</li>
+          <li>投稿入口：编辑组收</li>
+          <li>服务时间：周一至周五</li>
+          <li>探花官网首页 · 2026</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 探花品牌 · 保留所有权利</span>
+      <span>探花官网首页 · 城市精选 · 人物故事</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">内容</p>
+    <button class="btn small" type="button" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"探花官网首页",
+  "url":"https://www.example.com/",
+  "description":"探花官网首页是探花品牌官方门户，汇聚探花榜、城市精选、人物故事与会员服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"探花品牌",
+    "description":"探花以温和的目光重新发现城市与人，记录值得被看见的日常。",
+    "foundingDate":"2018"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ navLinks.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('#rankFilters .chip');
+  var cards = document.querySelectorAll('.rank-card');
+  var empty = document.getElementById('rankEmpty');
+  var currentCat = 'all';
+  var currentKey = '';
+  var searchInput = document.getElementById('siteSearch');
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var searchOk = !currentKey || key.indexOf(currentKey) !== -1;
+      var show = catOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKey = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentKey){
+      var visible = 0;
+      cards.forEach(function(c){ if(c.style.display !== 'none') visible++; });
+      showToast(visible ? '找到 ' + visible + ' 条相关内容' : '没有匹配内容，试试其他关键词');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()){ currentKey = ''; applyFilter(); }
+  });
+
+  // 点赞、收藏、复制
+  cards.forEach(function(card){
+    var like = card.querySelector('.like');
+    var fav = card.querySelector('.fav');
+    var copy = card.querySelector('.copy');
+    var num = card.querySelector('.num');
+
+    like.addEventListener('click', function(){
+      var on = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var count = parseInt(num.textContent, 10);
+      num.textContent = on ? count + 1 : count - 1;
+      showToast(on ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+
+    fav.addEventListener('click', function(){
+      var on = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fav.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+
+    copy.addEventListener('click', function(){
+      copyLink(copy.dataset.url);
+    });
+  });
+
+  function copyLink(hash){
+    var link = location.href.split('#')[0] + (hash || '');
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = link; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  document.getElementById('footCopy').addEventListener('click', function(e){
+    e.preventDefault();
+    copyLink('');
+  });
+
+  // 弹窗
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    openModal('订阅探花简报', '感谢你的关注。探花简报每周一封，包含城市精选与人物故事，我们只在真正有内容时写信给你。请通过合作邮箱 hello@example.com 留下你的收件地址，编辑组会尽快确认。');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
